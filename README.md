@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
+<h1 data-importer="text" align="center">Hello👋 :) My name is Ryan Jackman, and I'm a 4th Year student of Computer Science at SETU Waterford</h1>
 
 ###
 

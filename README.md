@@ -1,6 +1,10 @@
-<h1 data-importer="text" align="center">Hello👋 :) My name is Ryan Jackman, and I'm a 4th Year student of Computer Science at SETU Waterford</h1>
+<h1 data-importer="text" align="center">Hello👋 :)</h1>
 
-###
+<p data-importer="text" align="center">My name is Ryan Jackman, and I'm a 4th Year student of Computer Science at SETU Waterford.</p>
+
+<h4 data-importer="text" align="center"> Here's some of my skills:</h4>
+
+### Languages
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
@@ -24,7 +28,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
 </div>
 
-###
+### Software & Platforms
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
